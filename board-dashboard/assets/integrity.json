@@ -1,0 +1,9 @@
+{
+  "files": {
+    "house.js": "70492f8e2e9c1cf300b0007e56df350ad05718e658caeaf285abd968c663e04b",
+    "shell.html": "7704613022ad4e8fffdea2899cebe927a39076030c6fb7708375d4572e3ab753",
+    "tokens.json": "5d90c4e8a480d21575f18b3cd30bc085cabf3adb12837f839419765d268fd169",
+    "vendor/plotly-basic.min.js": "ca71d82704e1e7fbc7cd0b8813845b048bbb0f56e4dae66188d2be2dc3f1f9aa"
+  },
+  "note": "SHA-256 of the sealed assets. Regenerate only for a deliberate change: python scripts/install.py --seal"
+}

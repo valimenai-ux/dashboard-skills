@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytics Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: 'Inter', sans-serif; margin: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #1e293b; }
+  .sidebar { position: fixed; top: 0; left: 0; width: 220px; height: 100vh; background: #0f172a; color: white; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 32px; }
+  .header { text-align: center; margin-bottom: 32px; }
+  .filters { display: flex; justify-content: center; gap: 12px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .card { background: rgba(255, 255, 255, 0.9); border-radius: 16px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); backdrop-filter: blur(10px); padding: 24px; transition: transform 0.3s ease; }
+  .card:hover { transform: translateY(-4px); }
+  .kpi-value { font-size: 32px; font-weight: 700; }
+  .kpi-label { font-size: 9px; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .positive { color: #10b981; }
+  .negative { color: #ef4444; }
+  .badge { border-radius: 999px; padding: 2px 8px; }
+  .insight-box { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 16px; animation: pulse 2s infinite; }
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.7; } 100% { opacity: 1; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 2px solid #334155; padding: 8px; text-align: center; }
+  tr:nth-child(even) { background: #f1f5f9; }
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <h2>🏦 BankView</h2>
+  <nav><a href="#">📊 Overview</a><a href="#">📈 Trends</a><a href="#">⚙️ Settings</a></nav>
+</aside>
+<div class="container">
+  <div class="header">
+    <h1>📊 Dashboard Overview</h1>
+    <h1>Key Metrics</h1>
+    <h2>Strong Performance Across the Board</h2>
+  </div>
+  <div class="filters">
+    <select><option>Q3 2026</option></select>
+    <select><option>All regions</option></select>
+    <select><option>All products</option></select>
+    <input type="date">
+    <input type="text" placeholder="Search">
+  </div>
+  <div class="kpi-grid">
+    <div class="card"><span class="icon">💰</span><div class="kpi-value">$4.2B</div><div class="kpi-label">Total Deposits</div><span class="badge positive">▲ 12.34567%</span></div>
+    <div class="card"><span class="icon">📈</span><div class="kpi-value">3.24871%</div><div class="kpi-label">Net Interest Margin</div><span class="badge negative">▼ -0.8%</span></div>
+    <div class="card"><span class="icon">⚡</span><div class="kpi-value">58.2%</div><div class="kpi-label">Efficiency Ratio</div><span class="badge positive">▲ 1.1%</span></div>
+    <div class="card"><span class="icon">🛡️</span><div class="kpi-value">12.1%</div><div class="kpi-label">CET1</div><span class="badge positive">▲ 0.3%</span></div>
+  </div>
+  <div class="insight-box">
+    <h3>💡 Key Insights</h3>
+    <p>NIM improved due to lower funding costs, a strong result that outperforms peers.</p>
+  </div>
+  <div id="mix"></div><div id="trend"></div><div id="banks"></div><div id="a"></div><div id="b"></div><div id="walk"></div>
+  <table class="table-striped">
+    <tr><th>Bank</th><th>NIM</th><th>Change</th></tr>
+    <tr><td>Us</td><td>3.24871%</td><td>(0.5)%</td></tr>
+    <tr><td>Peer 1</td><td>3.10%</td><td>-1.2%</td></tr>
+  </table>
+</div>
+<script>
+  Plotly.newPlot('mix', [{type: 'pie', hole: 0.5, labels: ['Core', 'Wholesale', 'Sweep'], values: [60, 25, 15]}],
+    {title: {text: 'Funding Mix', x: 0.5, xanchor: 'center'}, showlegend: true, legend: {bordercolor: '#cbd5e1', borderwidth: 1},
+     paper_bgcolor: '#f8fafc', plot_bgcolor: '#f8fafc', colorway: ['#ff0000', '#00ff00', '#0000ff']});
+
+  Plotly.newPlot('trend', [
+      {type: 'bar', name: 'NII', x: ['Q3', 'Q2', 'Q1'], y: [820, 810, 790], marker: {color: 'green'}},
+      {type: 'scatter', mode: 'lines+markers+text', name: 'NIM', yaxis: 'y2', x: ['Q3', 'Q2', 'Q1'], y: [3.2, 3.1, 3.0], text: ['3.2', '3.1', '3.0']}
+    ],
+    {yaxis: {title: 'NII ($M)', range: [700, 900]}, yaxis2: {title: 'NIM (%)', overlaying: 'y', side: 'right'},
+     xaxis: {tickangle: -45, showgrid: true, griddash: 'dash', autorange: 'reversed'}, transition: {duration: 500},
+     font: {size: 9}});
+
+  var traces = [];
+  for (var i = 0; i < 13; i++) { traces.push({type: 'scatter', mode: 'lines', x: [1, 2, 3], y: [i, i + 1, i + 2], line: {width: 2}}); }
+  Plotly.newPlot('banks', traces, {colorscale: 'Rainbow'});
+  var named = [{name: 'A'}, {name: 'B'}, {name: 'C'}, {name: 'D'}, {name: 'E'}, {name: 'F'}, {name: 'G'}];
+
+  Plotly.newPlot('a', [{type: 'bar', y: [55, 60]}], {yaxis: {title: 'Efficiency ratio (%)', range: [50, 70]}});
+  Plotly.newPlot('b', [{type: 'bar', y: [55, 60]}], {yaxis: {title: 'Efficiency ratio (%)', range: [0, 100]}});
+
+  Plotly.newPlot('walk', [{type: 'waterfall', x: ['Start', 'Rates', 'Mix', 'End'], y: [3.1, 0.08, -0.03, 0], measure: ['absolute', 'relative', 'relative', 'total']}], {});
+
+  fetch('https://api.example.com/metrics').then(function (r) { return r.json(); });
+</script>
+</body>
+</html>

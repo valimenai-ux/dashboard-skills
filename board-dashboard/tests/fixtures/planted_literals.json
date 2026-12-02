@@ -1,0 +1,39 @@
+{
+  "must_catch": {
+    "assets/house.js": [
+      "var c = '#12AB9F';",
+      "x.size = 13;",
+      "font: 'Arial'",
+      "color: 'red'",
+      "fill: rgb(1,2,3)"
+    ],
+    "assets/shell.html": [
+      "<p style='margin:12px'>",
+      "h1{color:#FFF}",
+      "body{color: black;}"
+    ],
+    "references/layouts.md": [
+      "Use a 14px title.",
+      "Set the bars to #0051A5."
+    ],
+    "scripts/build.py": [
+      "PAD = '8px'",
+      "FONT = 'Helvetica'"
+    ]
+  },
+  "must_allow": {
+    "assets/house.js": [
+      "var w = T.chart.line.subject.width / 2;",
+      "a[i + 1] = b[0] * 100;",
+      "el.setAttribute('data-view', id);"
+    ],
+    "assets/shell.html": [
+      "h1{font-size:var(--type-page-title);color:var(--color-ink)}",
+      "<a href=\"#view=peer&amp;basis=fte\">"
+    ],
+    "references/layouts.md": [
+      "The smallest text allowed is the `limits.min_text_px` token.",
+      "Open `#view=peer&basis=fte`."
+    ]
+  }
+}

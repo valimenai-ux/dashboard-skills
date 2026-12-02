@@ -1,0 +1,21 @@
+line,label,side,tier,tier_label,order,scope
+loans_comm,Commercial loans,asset,loans,Loans,10,both
+loans_resi,Residential loans,asset,loans,Loans,11,both
+loans_cons,Consumer loans,asset,loans,Loans,12,both
+securities,Securities,asset,securities,Securities,20,both
+cash,Cash and deposits with banks,asset,cash,Cash,30,both
+cons_assets,Consolidation: earning assets,asset,consolidation,Consolidation adjustments,40,consolidated
+dda,Non-interest-bearing deposits,funding,free,Non-interest-bearing and equity,50,both
+equity,Equity,funding,free,Non-interest-bearing and equity,51,both
+sweep,Affiliate sweep,funding,sweep,Affiliate sweep,60,both
+aff_dep,Other affiliate deposits,funding,affiliate,Other affiliate funding,70,both
+int_chk,Interest checking,funding,core,Core interest-bearing,80,both
+mma,Money market,funding,core,Core interest-bearing,81,both
+savings,Savings,funding,core,Core interest-bearing,82,both
+cds,Client time deposits,funding,core,Core interest-bearing,83,both
+brokered,Brokered time deposits,funding,wholesale,Wholesale,90,both
+advances,Term advances,funding,wholesale,Wholesale,91,both
+fees,Loan fees,income,,,100,both
+hedges,Hedge income,income,,,101,both
+fte_adj,Tax-equivalent adjustment,fte,,,102,both
+paa,Purchase accounting adjustments,income,,,110,consolidated

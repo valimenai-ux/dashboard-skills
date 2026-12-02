@@ -1,0 +1,9 @@
+{
+  "data_path": "data",
+  "mapping_path": "data",
+  "output": "dist/index.html",
+  "source": "Synthetic peer panel from scripts/make_synthetic.py, seed 7",
+  "synthetic": true,
+  "amount_unit": "usd_m",
+  "annualisation": "actual/365"
+}

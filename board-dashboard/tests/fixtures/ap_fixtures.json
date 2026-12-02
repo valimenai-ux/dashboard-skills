@@ -1,0 +1,114 @@
+{
+ "default_title": "Subject Bank: net interest margin, 3Q26",
+ "fixtures": {
+  "_baseline": {
+   "head": "",
+   "body": "<p>Net interest margin 3.24%</p>",
+   "expect": []
+  },
+  "AP01": {
+   "body": "<div class=\"card\">Net interest margin</div>"
+  },
+  "AP02": {
+   "head": "<style>p{color:#123456}</style>"
+  },
+  "AP03": {
+   "head": "<style>div{box-shadow:var(--x)}</style>"
+  },
+  "AP04": {
+   "body": "<script>var trace = {type: 'pie'};</script>"
+  },
+  "AP05": {
+   "body": "<p>Margin &#x1F4C8;</p>"
+  },
+  "AP06": {
+   "title": "Dashboard Overview",
+   "h1": "Dashboard Overview"
+  },
+  "AP07": {
+   "body": "<h1>Subject Bank: efficiency ratio, 3Q26</h1>"
+  },
+  "AP08": {
+   "body": "<script>var layout = {yaxis2: {side: 'right'}};</script>"
+  },
+  "AP09": {
+   "body": "<script>var layout = {showlegend: true};</script>"
+  },
+  "AP10": {
+   "body": "<script>var layout = {xaxis: {showgrid: true}};</script>"
+  },
+  "AP11": {
+   "head": "<style>p{text-overflow:ellipsis}</style>"
+  },
+  "AP12": {
+   "body": "<p class=\"headline-value\">$4,200</p>"
+  },
+  "AP13": {
+   "body": "<script>lib.newPlot('a', [], {});</script>"
+  },
+  "AP14": {
+   "body": "<span class=\"positive\">3.2%</span>"
+  },
+  "AP15": {
+   "body": "<p>Margin 3.24567%</p>"
+  },
+  "AP16": {
+   "body": "<p>Key takeaway for the quarter</p>"
+  },
+  "AP17": {
+   "body": "<script>var trace = {type: 'bar'}; var axis = {beginAtZero: false};</script>"
+  },
+  "AP18": {
+   "body": "<script>var layout = {colorscale: 'Rainbow'};</script>"
+  },
+  "AP19": {
+   "head": "<style>@keyframes fade{from{opacity:0}to{opacity:1}}</style>"
+  },
+  "AP20": {
+   "body": "<aside>Menu</aside>"
+  },
+  "AP21": {
+   "head": "<script src=\"https://example.org/lib.js\"></script>"
+  },
+  "AP22": {
+   "body": "<script>var a = {yaxis: {title: 'Margin', range: [0, 5]}}; var b = {yaxis: {title: 'Margin', range: [2, 4]}};</script>"
+  },
+  "AP23": {
+   "head": "<style>tr:nth-child(even){font-weight:700}</style>"
+  },
+  "AP24": {
+   "body": "<script>for (var i = 0; i < 13; i++) { traces.push({mode: 'lines'}); }</script>"
+  },
+  "AP25": {
+   "head": "<style>h1{text-align:center}</style>"
+  },
+  "AP26": {
+   "body": "<script>var walk = {type: 'waterfall', x: [1], y: [2]};</script>"
+  },
+  "AP27": {
+   "body": "<table><tr><td>(1.2)%</td><td>-0.8%</td></tr></table>"
+  },
+  "AP28": {
+   "title": "Subject Bank: strong net interest margin, 3Q26",
+   "h1": "Subject Bank: strong net interest margin, 3Q26"
+  },
+  "AP29": {
+   "body": "<script>var axis = {griddash: 'dash'};</script>"
+  },
+  "AP32": {
+   "body": "<script>var layout = {xaxis: {autorange: 'reversed'}};</script>"
+  },
+  "AP33": {
+   "body": "<script>var trace = {mode: 'lines+markers+text'};</script>"
+  },
+  "AP34": {
+   "body": "<script>Plotly.newPlot('a', [], {});</script>",
+   "also": [
+    "AP13"
+   ]
+  },
+  "AP35": {
+   "head": "<style>p{font-size:9px}</style>"
+  }
+ }
+}

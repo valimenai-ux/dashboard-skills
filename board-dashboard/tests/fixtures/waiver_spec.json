@@ -1,0 +1,6 @@
+{
+  "mode": "live",
+  "topic": "Dashboard",
+  "views": [],
+  "allow": ["AP11", "AP21", "AP34"]
+}

@@ -1,0 +1,3 @@
+# Byte-identical builds on every OS: no line-ending conversion anywhere.
+* -text
+*.cmd -text

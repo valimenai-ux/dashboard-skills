@@ -1,0 +1,46 @@
+{
+  "mode": "live",
+  "topic": "Net interest margin and funding mix",
+  "controls": [
+    "basis",
+    "window"
+  ],
+  "windows": [
+    12,
+    24,
+    6
+  ],
+  "views": [
+    {
+      "id": "margin",
+      "tab": "Margin",
+      "layout": "trend",
+      "strip": [
+        "nim",
+        "asset_yield",
+        "funding_cost",
+        "nii"
+      ],
+      "metrics": [
+        "nim",
+        "funding_cost"
+      ]
+    },
+    {
+      "id": "funding",
+      "tab": "Funding mix",
+      "layout": "composition",
+      "stack": "funding"
+    },
+    {
+      "id": "bridge",
+      "tab": "NIM bridge",
+      "layout": "bridge"
+    },
+    {
+      "id": "checks",
+      "tab": "Data checks",
+      "layout": "checks"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+metric,label,unit,basis,pair,parent,amount,rank_from,order
+nim_fte,Net interest margin,rate,fte,nim_rep,,nii_fte,,1
+nim_rep,Net interest margin,rate,reported,nim_fte,,nii_rep,,2
+eff_fte,Efficiency ratio,pct,fte,eff_rep,,,,3
+eff_rep,Efficiency ratio,pct,reported,eff_fte,,,,4
+roaa,Return on average assets,rate,,,,net_income,,5
+rotce,Return on tangible common equity,pct,,,,,,6
+cet1,CET1 ratio,pct,,,,,,7
+ldr,Loans to deposits,pct,,,,,,8
+cod,Cost of deposits,rate,,,,,,9
+nco,Net charge-offs to average loans,rate,,,,,,10
+deposits,Total deposits,usd_m,,,,,,20
+dep_nib,Non-interest-bearing deposits,usd_m,,,deposits,,,21
+dep_core,Interest-bearing core deposits,usd_m,,,deposits,,,22
+dep_time,Time deposits,usd_m,,,deposits,,,23
+dep_brokered,Brokered deposits,usd_m,,,deposits,,,24
+nii_fte,Net interest income,usd_m,fte,nii_rep,,,,30
+nii_rep,Net interest income,usd_m,reported,nii_fte,,,,31
+net_income,Net income,usd_m,,,,,,32

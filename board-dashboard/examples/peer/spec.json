@@ -1,0 +1,72 @@
+{
+  "mode": "live",
+  "topic": "Peer comparison",
+  "controls": [
+    "basis",
+    "window",
+    "gsib"
+  ],
+  "windows": [
+    12,
+    8,
+    20
+  ],
+  "views": [
+    {
+      "id": "overview",
+      "tab": "Overview",
+      "layout": "overview",
+      "strip": [
+        "nim_fte",
+        "eff_fte",
+        "roaa",
+        "cet1",
+        "ldr"
+      ],
+      "table": [
+        "nim_fte",
+        "eff_fte",
+        "roaa",
+        "rotce",
+        "cet1",
+        "ldr",
+        "cod",
+        "nco",
+        "dep_nib",
+        "dep_brokered"
+      ]
+    },
+    {
+      "id": "peer",
+      "tab": "Peer rank",
+      "layout": "peer",
+      "metrics": [
+        "nim_fte",
+        "eff_fte",
+        "roaa",
+        "cet1"
+      ]
+    },
+    {
+      "id": "trend",
+      "tab": "Trend",
+      "layout": "trend",
+      "metrics": [
+        "nim_fte",
+        "cod"
+      ]
+    },
+    {
+      "id": "deposits",
+      "tab": "Deposit mix",
+      "layout": "composition",
+      "stack": "deposits",
+      "order": "ordered"
+    },
+    {
+      "id": "checks",
+      "tab": "Data checks",
+      "layout": "checks"
+    }
+  ]
+}
